@@ -34,9 +34,9 @@ GOTO end
 
 CHATNODE newspaper
 You open up the newspaper
-- Read science news 
-- Read social news
-- Read business news
+- Read science news  GOTO science_news
+- Read social news   GOTO social_news
+- Read business news GOTO business_news
 
 CHATNODE science_news
 Scientists just discovered <insert cool thing here>!
