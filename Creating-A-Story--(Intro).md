@@ -130,4 +130,4 @@ conversation.end("Id of the next scene (chapter) to go to");
 </command>
 ```
 ---
-For a more in-depth exploration of stories, see the Syntax page. You can also imbed java code. See the Java code page for more information on that.
+For a more in-depth exploration of stories, see the Syntax page. You can also embed java code. See the Java code page for more information on that.
