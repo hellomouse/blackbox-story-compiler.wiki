@@ -17,20 +17,21 @@ newspaper and a cup of coffee. What do you do?
 
 CHATNODE phone
 You check your phone.
-<choice>
-<label>Check social media</label>
+- Check social media GOTO social_media
+- Look at memes      GOTO memes
+- Read a book        GOTO book
+
+CHATNODE social_media
 You browse social media. Where did the time go?
-GOTO end
-</choice>
-<choice>
-<label>Look at memes</label>
+- [Continue] GOTO end
+
+CHATNODE memes
 You look at some memes. Your happiness increases!
-GOTO end
-</choice>
-<label>Read a book</label>
+- [Continue] GOTO end
+
+CHATNODE book
 You read an exciting book.
-GOTO end
-</choice>
+- [Continue] GOTO end
 
 CHATNODE newspaper
 You open up the newspaper
@@ -56,7 +57,7 @@ You drink your coffee! You're more awake now!
 
 # Display text and end story after 2000 ms (2s)
 CHATNODE end 2000
-Satisified with your stay, you go home.
+Satisfied with your stay, you go home.
 <timeout>
 GOTO ending_one
 </timeout>
